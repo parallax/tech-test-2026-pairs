@@ -1,5 +1,7 @@
 # Parallax Memory Pairs - Technical Test
 
+![Finished Game](./finished-game.png)
+
 ## Time allowed: 2 hours
 
 ### Step 1 - Planning (30 minutes)
